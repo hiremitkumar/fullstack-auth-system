@@ -54,7 +54,7 @@ function LoginForm() {
 
       {registered && (
         <div className="mt-4 rounded-md border border-green-200 bg-green-50 p-3 text-sm text-green-800">
-          Account created successfully. Please sign in.
+          Account created successfully. Please sign in..
         </div>
       )}
 
